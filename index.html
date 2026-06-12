@@ -1,493 +1,187 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>富國島五日遊｜夫夫員旅 2026</title>
+  <!-- Open Graph -->
+  <meta property="og:title" content="富國島五日遊｜夫夫員旅 2026">
+  <meta property="og:description" content="5天4夜，台中飛富國島。纜車、日落小鎮、Safari、大世界——全收進這裡了。">
+  <meta property="og:image" content="https://mikematw0316-labbot.github.io/phuquoc-trip-2026/media-webp/d2-sunset/IMG_3292.webp">
+  <meta property="og:url" content="https://mikematw0316-labbot.github.io/phuquoc-trip-2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Serif+TC:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --cream: #f8f3ec;
-      --warm-white: #fdf9f4;
-      --gold: #c9a84c;
-      --gold-light: #e8d5a3;
-      --brown: #1a1410;
-      --brown-mid: #5c4a35;
-      --stone: #8a7f72;
-      --terracotta: #c25b3f;
-      --teal: #2a7a6a;
-      --sky: #4a8fa8;
+      --cream: #f8f3ec; --warm-white: #fdf9f4;
+      --gold: #c9a84c; --gold-light: #e8d5a3;
+      --brown: #1a1410; --brown-mid: #5c4a35;
+      --stone: #8a7f72; --terracotta: #c25b3f;
     }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--cream);
-      color: var(--brown);
-      font-family: 'Inter', sans-serif;
-      font-size: clamp(0.9rem, 1.5vw, 1rem);
-      line-height: 1.8;
-      overflow-x: hidden;
-    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--cream);color:var(--brown);font-family:'Inter',sans-serif;font-size:clamp(.9rem,1.5vw,1rem);line-height:1.8;overflow-x:hidden}
 
     /* ── HERO ── */
-    .hero {
-      position: relative;
-      height: 100vh;
-      min-height: 600px;
-      overflow: hidden;
-      display: flex;
-      align-items: flex-end;
-      padding: clamp(2rem, 5vw, 5rem);
-    }
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      background: url('media/d2-sunset/IMG_3292.JPG') center/cover no-repeat;
-      transform: scale(1.04);
-      transition: transform 8s ease;
-    }
-    .hero:hover .hero-bg { transform: scale(1); }
-    .hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10,8,5,0.88) 0%, rgba(10,8,5,0.3) 55%, transparent 100%);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 800px;
-    }
-    .hero-eyebrow {
-      font-size: clamp(0.75rem, 1.5vw, 0.85rem);
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-      margin-bottom: 1rem;
-    }
-    .hero-title {
-      font-family: 'Noto Serif TC', 'Playfair Display', serif;
-      font-size: clamp(2.8rem, 8vw, 7rem);
-      font-weight: 700;
-      color: #fff;
-      line-height: 1.1;
-      margin-bottom: 1.2rem;
-    }
-    .hero-sub {
-      font-size: clamp(1rem, 2vw, 1.2rem);
-      color: rgba(255,255,255,0.75);
-      max-width: 460px;
-      line-height: 1.7;
-      margin-bottom: 2rem;
-    }
-    .hero-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
-    .hero-tag {
-      padding: 0.35rem 0.9rem;
-      background: rgba(255,255,255,0.12);
-      backdrop-filter: blur(4px);
-      border: 1px solid rgba(255,255,255,0.2);
-      border-radius: 2rem;
-      color: rgba(255,255,255,0.9);
-      font-size: 0.78rem;
-      letter-spacing: 0.05em;
-    }
-    .hero-scroll {
-      position: absolute;
-      bottom: 2.5rem;
-      right: 2.5rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.4rem;
-      color: rgba(255,255,255,0.5);
-      font-size: 0.7rem;
-      letter-spacing: 0.12em;
-    }
-    .hero-scroll::before {
-      content: '';
-      display: block;
-      width: 1px;
-      height: 40px;
-      background: rgba(255,255,255,0.3);
-    }
+    .hero{position:relative;height:100vh;min-height:600px;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(2rem,5vw,5rem)}
+    .hero-bg{position:absolute;inset:0;background:url('media-webp/d2-sunset/IMG_3292.webp') center/cover no-repeat;transform:scale(1.04);transition:transform 8s ease}
+    .hero:hover .hero-bg{transform:scale(1)}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,5,.88) 0%,rgba(10,8,5,.3) 55%,transparent 100%)}
+    .hero-content{position:relative;z-index:2;max-width:800px}
+    .hero-eyebrow{font-size:clamp(.75rem,1.5vw,.85rem);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem}
+    .hero-title{font-family:'Noto Serif TC',serif;font-size:clamp(2.8rem,8vw,7rem);font-weight:700;color:#fff;line-height:1.1;margin-bottom:1.2rem}
+    .hero-sub{font-size:clamp(1rem,2vw,1.2rem);color:rgba(255,255,255,.75);max-width:460px;line-height:1.7;margin-bottom:2rem}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:.6rem}
+    .hero-tag{padding:.35rem .9rem;background:rgba(255,255,255,.12);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.2);border-radius:2rem;color:rgba(255,255,255,.9);font-size:.78rem;letter-spacing:.05em}
+    .hero-scroll{position:absolute;bottom:2.5rem;right:2.5rem;display:flex;flex-direction:column;align-items:center;gap:.4rem;color:rgba(255,255,255,.5);font-size:.7rem;letter-spacing:.12em}
+    .hero-scroll::before{content:'';display:block;width:1px;height:40px;background:rgba(255,255,255,.3)}
 
     /* ── FLIGHT BANNER ── */
-    .flight-banner {
-      background: var(--brown);
-      color: rgba(255,255,255,0.9);
-      padding: 1.2rem clamp(1.5rem, 5vw, 4rem);
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      flex-wrap: wrap;
-    }
-    .flight-item {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-    }
-    .flight-label {
-      font-size: 0.7rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--gold);
-      display: block;
-    }
-    .flight-val {
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-    .flight-arrow {
-      font-size: 1.2rem;
-      color: var(--gold);
-      flex-shrink: 0;
-    }
-    .flight-div {
-      width: 1px;
-      height: 2rem;
-      background: rgba(255,255,255,0.15);
-    }
+    .flight-banner{background:var(--brown);color:rgba(255,255,255,.9);padding:1.2rem clamp(1.5rem,5vw,4rem);display:flex;align-items:center;gap:2rem;flex-wrap:wrap}
+    .flight-item{display:flex;align-items:center;gap:1.2rem}
+    .flight-label{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);display:block}
+    .flight-val{font-size:.95rem;font-weight:500}
+    .flight-arrow{font-size:1.2rem;color:var(--gold);flex-shrink:0}
+    .flight-div{width:1px;height:2rem;background:rgba(255,255,255,.15)}
 
     /* ── STICKY NAV ── */
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(248, 243, 236, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(201,168,76,0.2);
-      padding: 0 clamp(1rem, 5vw, 4rem);
-      display: flex;
-      gap: 0;
-      overflow-x: auto;
-    }
-    .nav a {
-      padding: 1rem 1.4rem;
-      font-size: 0.82rem;
-      letter-spacing: 0.06em;
-      text-decoration: none;
-      color: var(--stone);
-      white-space: nowrap;
-      border-bottom: 2px solid transparent;
-      transition: all 0.2s;
-      flex-shrink: 0;
-    }
-    .nav a:hover, .nav a.active {
-      color: var(--brown);
-      border-bottom-color: var(--gold);
-    }
+    .nav{position:sticky;top:0;z-index:100;background:rgba(248,243,236,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.2);padding:0 clamp(1rem,5vw,4rem);display:flex;gap:0;overflow-x:auto}
+    .nav a{padding:1rem 1.4rem;font-size:.82rem;letter-spacing:.06em;text-decoration:none;color:var(--stone);white-space:nowrap;border-bottom:2px solid transparent;transition:all .2s;flex-shrink:0}
+    .nav a:hover,.nav a.active{color:var(--brown);border-bottom-color:var(--gold)}
 
-    /* ── DAY HEADER ── */
-    .day-hero {
-      position: relative;
-      height: 70vh;
-      min-height: 400px;
-      overflow: hidden;
-      display: flex;
-      align-items: flex-end;
-      padding: clamp(2rem, 5vw, 4rem);
-    }
-    .day-hero-bg {
-      position: absolute;
-      inset: 0;
-      background-size: cover;
-      background-position: center;
-      transition: transform 0.6s ease;
-    }
-    .day-hero:hover .day-hero-bg { transform: scale(1.03); }
-    .day-hero-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10,8,5,0.85) 0%, rgba(10,8,5,0.2) 60%, transparent 100%);
-    }
-    .day-hero-content {
-      position: relative;
-      z-index: 2;
-    }
-    .day-badge {
-      display: inline-block;
-      padding: 0.3rem 0.8rem;
-      background: var(--gold);
-      color: var(--brown);
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      font-weight: 600;
-      margin-bottom: 0.8rem;
-    }
-    .day-title {
-      font-family: 'Noto Serif TC', serif;
-      font-size: clamp(2rem, 5vw, 4rem);
-      color: #fff;
-      line-height: 1.1;
-      margin-bottom: 0.6rem;
-    }
-    .day-sub {
-      color: rgba(255,255,255,0.7);
-      font-size: clamp(0.9rem, 1.8vw, 1.05rem);
-    }
+    /* ── DAY HERO ── */
+    .day-hero{position:relative;height:70vh;min-height:400px;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(2rem,5vw,4rem)}
+    .day-hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s ease}
+    .day-hero:hover .day-hero-bg{transform:scale(1.03)}
+    .day-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,8,5,.85) 0%,rgba(10,8,5,.2) 60%,transparent 100%)}
+    .day-hero-content{position:relative;z-index:2}
+    .day-badge{display:inline-block;padding:.3rem .8rem;background:var(--gold);color:var(--brown);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:.8rem}
+    .day-title{font-family:'Noto Serif TC',serif;font-size:clamp(2rem,5vw,4rem);color:#fff;line-height:1.1;margin-bottom:.6rem}
+    .day-sub{color:rgba(255,255,255,.7);font-size:clamp(.9rem,1.8vw,1.05rem)}
 
-    /* ── SECTION LAYOUT ── */
-    .section {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4rem);
-    }
-    .section-alt {
-      background: var(--warm-white);
-    }
-    .section-dark {
-      background: var(--brown);
-      color: rgba(255,255,255,0.9);
-    }
-    .section-dark .section {
-      color: rgba(255,255,255,0.9);
-    }
-    .section-dark .section-title { color: #fff; }
-    .section-dark .section-body { color: rgba(255,255,255,0.75); }
-    .section-dark .section-label { color: var(--gold-light); }
+    /* ── SECTION ── */
+    .section{max-width:1200px;margin:0 auto;padding:clamp(3rem,6vw,5rem) clamp(1.5rem,5vw,4rem)}
+    .section-alt{background:var(--warm-white)}
+    .section-label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+    .section-title{font-family:'Noto Serif TC',serif;font-size:clamp(1.6rem,3.5vw,2.5rem);line-height:1.2;margin-bottom:1rem;color:var(--brown)}
+    .section-body{color:var(--brown-mid);max-width:600px;line-height:1.9;font-size:clamp(.88rem,1.4vw,.97rem);margin-bottom:2rem}
 
-    .section-label {
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 0.6rem;
-    }
-    .section-title {
-      font-family: 'Noto Serif TC', serif;
-      font-size: clamp(1.6rem, 3.5vw, 2.5rem);
-      line-height: 1.2;
-      margin-bottom: 1rem;
-      color: var(--brown);
-    }
-    .section-body {
-      color: var(--brown-mid);
-      max-width: 600px;
-      line-height: 1.9;
-      font-size: clamp(0.88rem, 1.4vw, 0.97rem);
-      margin-bottom: 2rem;
-    }
-
-    /* ── TWO-COL SPLIT ── */
-    .split {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0;
-      align-items: stretch;
-    }
-    .split.reverse { direction: rtl; }
-    .split.reverse > * { direction: ltr; }
-    .split-img {
-      position: relative;
-      overflow: hidden;
-      min-height: 400px;
-    }
-    .split-img img, .split-img video {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-    .split-img:hover img, .split-img:hover video { transform: scale(1.04); }
-    .split-img-label {
-      position: absolute;
-      top: 1.2rem;
-      left: 1.2rem;
-      font-style: italic;
-      color: rgba(255,255,255,0.85);
-      font-size: 0.8rem;
-      text-shadow: 0 1px 4px rgba(0,0,0,0.6);
-      z-index: 2;
-    }
-    .split-content {
-      padding: clamp(2rem, 4vw, 3.5rem);
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
+    /* ── SPLIT ── */
+    .split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+    .split.reverse{direction:rtl}.split.reverse>*{direction:ltr}
+    .split-img{position:relative;overflow:hidden;min-height:400px}
+    .split-img picture,.split-img picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .split-img:hover picture img{transform:scale(1.04)}
+    .split-img-label{position:absolute;top:1.2rem;left:1.2rem;font-style:italic;color:rgba(255,255,255,.85);font-size:.8rem;text-shadow:0 1px 4px rgba(0,0,0,.6);z-index:2}
+    .split-content{padding:clamp(2rem,4vw,3.5rem);display:flex;flex-direction:column;justify-content:center}
 
     /* ── PHOTO GRID ── */
-    .photo-grid {
-      display: grid;
-      gap: 4px;
-    }
-    .photo-grid-2 { grid-template-columns: repeat(2, 1fr); }
-    .photo-grid-3 { grid-template-columns: repeat(3, 1fr); }
-    .photo-grid-4 { grid-template-columns: repeat(4, 1fr); }
-    .photo-grid-auto { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-    .photo-item {
-      overflow: hidden;
-      aspect-ratio: 4/3;
-      background: #e8e0d8;
-    }
-    .photo-item.tall { aspect-ratio: 3/4; }
-    .photo-item.wide { aspect-ratio: 16/9; grid-column: span 2; }
-    .photo-item.square { aspect-ratio: 1; }
-    .photo-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-      display: block;
-    }
-    .photo-item:hover img { transform: scale(1.05); }
+    .photo-grid{display:grid;gap:4px}
+    .photo-grid-2{grid-template-columns:repeat(2,1fr)}
+    .photo-grid-3{grid-template-columns:repeat(3,1fr)}
+    .photo-grid-4{grid-template-columns:repeat(4,1fr)}
+    .photo-item{overflow:hidden;aspect-ratio:4/3;background:#e8e0d8}
+    .photo-item.portrait{aspect-ratio:3/4}
+    .photo-item picture{display:block;width:100%;height:100%}
+    .photo-item picture img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;display:block}
+    .photo-item:hover picture img{transform:scale(1.05)}
 
-    /* ── VIDEO BLOCK ── */
-    .video-grid {
-      display: grid;
-      gap: 4px;
-    }
-    .video-grid-2 { grid-template-columns: repeat(2, 1fr); }
-    .video-grid-3 { grid-template-columns: repeat(3, 1fr); }
-    .video-wrap {
-      overflow: hidden;
-      background: #1a1410;
-      aspect-ratio: 16/9;
-    }
-    .video-wrap video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    /* ── VIDEO CLICK-TO-LOAD ── */
+    .vid-wrap{position:relative;overflow:hidden;background:#0a0805;aspect-ratio:16/9;cursor:pointer}
+    .vid-wrap .vid-poster{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .3s}
+    .vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.35);border:none;cursor:pointer;transition:background .2s}
+    .vid-play:hover{background:rgba(0,0,0,.5)}
+    .vid-play span{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--brown);padding-left:4px}
+    .vid-wrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .video-grid{display:grid;gap:4px}
+    .video-grid-2{grid-template-columns:repeat(2,1fr)}
+    .video-grid-3{grid-template-columns:repeat(3,1fr)}
 
-    /* ── MASONRY GALLERY ── */
-    .masonry {
-      columns: 3;
-      column-gap: 4px;
-    }
-    .masonry-item {
-      break-inside: avoid;
-      margin-bottom: 4px;
-      overflow: hidden;
-      background: #e8e0d8;
-    }
-    .masonry-item img {
-      width: 100%;
-      display: block;
-      transition: transform 0.6s ease;
-    }
-    .masonry-item:hover img { transform: scale(1.03); }
+    /* ── VIDEO FULL-BLEED ── */
+    .vid-bleed{position:relative;overflow:hidden}
+    .vid-bleed .vid-wrap{aspect-ratio:unset;height:clamp(250px,40vw,550px)}
+    .vid-bleed .vid-poster{position:absolute;inset:0;height:100%;object-fit:cover}
+    .vid-bleed-label{position:absolute;bottom:1.5rem;right:1.5rem;background:rgba(10,8,5,.65);backdrop-filter:blur(4px);padding:.4rem .9rem;color:rgba(255,255,255,.9);font-size:.78rem;font-style:italic;z-index:3;pointer-events:none}
 
-    /* ── QUOTE BLOCK ── */
-    .quote {
-      padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4rem);
-      text-align: center;
-      background: var(--brown);
-      color: #fff;
-    }
-    .quote-text {
-      font-family: 'Noto Serif TC', serif;
-      font-size: clamp(1.3rem, 3vw, 2rem);
-      font-style: italic;
-      line-height: 1.6;
-      max-width: 700px;
-      margin: 0 auto 1rem;
-      color: rgba(255,255,255,0.92);
-    }
-    .quote-attr {
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-    }
+    /* ── LIGHTBOX GALLERY ── */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:3px;padding:4px}
+    .gal-item{overflow:hidden;aspect-ratio:1;background:#e8e0d8;border:none;padding:0;cursor:pointer}
+    .gal-item picture{display:block;width:100%;height:100%}
+    .gal-item picture img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease,filter .3s;display:block}
+    .gal-item:hover picture img{transform:scale(1.08);filter:brightness(1.08)}
 
-    /* ── CAPTION ── */
-    .caption {
-      font-size: 0.78rem;
-      color: var(--stone);
-      margin-top: 0.5rem;
-      font-style: italic;
-    }
+    /* ── LIGHTBOX OVERLAY ── */
+    .lb{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .25s}
+    .lb.open{opacity:1}
+    .lb[hidden]{display:none}
+    .lb-img-wrap{max-width:90vw;max-height:90vh;display:flex;align-items:center;justify-content:center}
+    .lb-img-wrap img{max-width:90vw;max-height:90vh;object-fit:contain;display:block;user-select:none}
+    .lb-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;color:#fff;font-size:1.8rem;cursor:pointer;opacity:.7;transition:opacity .2s;line-height:1;padding:.3rem .6rem}
+    .lb-close:hover{opacity:1}
+    .lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:none;color:#fff;font-size:2.5rem;cursor:pointer;padding:.4rem .8rem;opacity:.7;transition:opacity .2s,background .2s;border-radius:4px}
+    .lb-prev{left:.8rem}.lb-next{right:.8rem}
+    .lb-prev:hover,.lb-next:hover{opacity:1;background:rgba(255,255,255,.2)}
+    .lb-counter{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.6);font-size:.8rem;letter-spacing:.1em}
+    .lb-loading{color:rgba(255,255,255,.5);font-size:.9rem}
 
-    /* ── WIDE PHOTO FULL BLEED ── */
-    .full-bleed {
-      position: relative;
-      overflow: hidden;
-    }
-    .full-bleed img {
-      width: 100%;
-      height: clamp(250px, 40vw, 550px);
-      object-fit: cover;
-      display: block;
-      transition: transform 0.8s ease;
-    }
-    .full-bleed:hover img { transform: scale(1.03); }
-    .full-bleed-label {
-      position: absolute;
-      bottom: 1.5rem;
-      right: 1.5rem;
-      background: rgba(10,8,5,0.65);
-      backdrop-filter: blur(4px);
-      padding: 0.4rem 0.9rem;
-      color: rgba(255,255,255,0.9);
-      font-size: 0.78rem;
-      font-style: italic;
-    }
+    /* ── MASONRY (small sections) ── */
+    .masonry{columns:3;column-gap:4px}
+    .masonry-item{break-inside:avoid;margin-bottom:4px;overflow:hidden;background:#e8e0d8}
+    .masonry-item picture{display:block}.masonry-item picture img{width:100%;display:block;transition:transform .6s ease}
+    .masonry-item:hover picture img{transform:scale(1.03)}
 
-    /* ── FOOTER ── */
-    footer {
-      background: var(--brown);
-      color: rgba(255,255,255,0.5);
-      text-align: center;
-      padding: 4rem 2rem;
-    }
-    footer h2 {
-      font-family: 'Noto Serif TC', serif;
-      font-size: clamp(1.5rem, 3vw, 2.2rem);
-      color: rgba(255,255,255,0.9);
-      margin-bottom: 0.8rem;
-    }
-    footer p { font-size: 0.88rem; line-height: 1.8; max-width: 500px; margin: 0 auto; }
-    .footer-gold { color: var(--gold); }
+    /* ── FULL BLEED IMG ── */
+    .full-bleed{position:relative;overflow:hidden}
+    .full-bleed picture img{width:100%;height:clamp(250px,40vw,550px);object-fit:cover;display:block;transition:transform .8s ease}
+    .full-bleed:hover picture img{transform:scale(1.03)}
+    .full-bleed-label{position:absolute;bottom:1.5rem;right:1.5rem;background:rgba(10,8,5,.65);backdrop-filter:blur(4px);padding:.4rem .9rem;color:rgba(255,255,255,.9);font-size:.78rem;font-style:italic}
+
+    /* ── QUOTE ── */
+    .quote{padding:clamp(3rem,6vw,5rem) clamp(1.5rem,5vw,4rem);text-align:center;background:var(--brown);color:#fff}
+    .quote-text{font-family:'Noto Serif TC',serif;font-size:clamp(1.3rem,3vw,2rem);font-style:italic;line-height:1.6;max-width:700px;margin:0 auto 1rem;color:rgba(255,255,255,.92)}
+    .quote-attr{font-size:.8rem;letter-spacing:.1em;color:var(--gold)}
 
     /* ── HOTEL STRIP ── */
-    .hotel-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 3px;
-    }
-    .hotel-strip .photo-item { aspect-ratio: 1; }
+    .hotel-strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:3px;padding:4px}
+    .hotel-strip .photo-item{aspect-ratio:1}
 
-    /* ── LABEL TAG ── */
-    .label-tag {
-      display: inline-block;
-      padding: 0.2rem 0.7rem;
-      font-size: 0.7rem;
-      letter-spacing: 0.1em;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      margin-bottom: 1.2rem;
-    }
+    /* ── FOOTER ── */
+    footer{background:var(--brown);color:rgba(255,255,255,.5);text-align:center;padding:4rem 2rem}
+    footer h2{font-family:'Noto Serif TC',serif;font-size:clamp(1.5rem,3vw,2.2rem);color:rgba(255,255,255,.9);margin-bottom:.8rem}
+    footer p{font-size:.88rem;line-height:1.8;max-width:500px;margin:0 auto}
+    .footer-gold{color:var(--gold)}
 
     /* ── RESPONSIVE ── */
-    @media (max-width: 768px) {
-      .split, .split.reverse { grid-template-columns: 1fr; direction: ltr; }
-      .split-img { min-height: 280px; }
-      .masonry { columns: 2; }
-      .photo-grid-3, .photo-grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .photo-item.wide { grid-column: span 1; aspect-ratio: 4/3; }
-      .video-grid-3 { grid-template-columns: repeat(2, 1fr); }
-      .flight-banner { gap: 1rem; }
+    @media(max-width:768px){
+      .split,.split.reverse{grid-template-columns:1fr;direction:ltr}
+      .split-img{min-height:280px}.masonry{columns:2}
+      .photo-grid-3,.photo-grid-4{grid-template-columns:repeat(2,1fr)}
+      .video-grid-3{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+      .flight-banner{gap:1rem}
+      .lb-prev{left:.3rem}.lb-next{right:.3rem}
     }
-    @media (max-width: 480px) {
-      .masonry { columns: 1; }
-      .photo-grid-2 { grid-template-columns: 1fr; }
+    @media(max-width:480px){
+      .masonry{columns:2}.photo-grid-2{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(3,1fr)}
     }
   </style>
 </head>
 <body>
 
-<!-- ══════════════ HERO ══════════════ -->
+<!-- Lightbox (shared) -->
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="相片預覽" hidden>
+  <button class="lb-close" id="lb-close" aria-label="關閉">✕</button>
+  <button class="lb-prev" id="lb-prev" aria-label="上一張">‹</button>
+  <button class="lb-next" id="lb-next" aria-label="下一張">›</button>
+  <div class="lb-img-wrap"><img id="lb-img" src="" alt="" loading="eager"></div>
+  <div class="lb-counter" id="lb-counter"></div>
+</div>
+
+<!-- ══ HERO ══ -->
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
@@ -506,41 +200,26 @@
   <div class="hero-scroll">SCROLL</div>
 </section>
 
-<!-- ══════════════ FLIGHT BANNER ══════════════ -->
+<!-- ══ FLIGHT BANNER ══ -->
 <div class="flight-banner">
   <div class="flight-item">
-    <div>
-      <span class="flight-label">去程</span>
-      <span class="flight-val">台中 RMQ → 富國島 PQC</span>
-    </div>
+    <div><span class="flight-label">去程</span><span class="flight-val">台中 RMQ → 富國島 PQC</span></div>
     <span class="flight-arrow">✈</span>
-    <div>
-      <span class="flight-label">班次</span>
-      <span class="flight-val">JX-333 · 07:05 起飛</span>
-    </div>
+    <div><span class="flight-label">班次</span><span class="flight-val">JX-333 · 07:05 起飛</span></div>
   </div>
   <div class="flight-div"></div>
   <div class="flight-item">
-    <div>
-      <span class="flight-label">回程</span>
-      <span class="flight-val">富國島 PQC → 台中 RMQ</span>
-    </div>
+    <div><span class="flight-label">回程</span><span class="flight-val">富國島 PQC → 台中 RMQ</span></div>
     <span class="flight-arrow">✈</span>
-    <div>
-      <span class="flight-label">班次</span>
-      <span class="flight-val">JX-334 · 飛行 3.5 小時</span>
-    </div>
+    <div><span class="flight-label">班次</span><span class="flight-val">JX-334 · 飛行 3.5 小時</span></div>
   </div>
   <div class="flight-div"></div>
   <div class="flight-item">
-    <div>
-      <span class="flight-label">住宿</span>
-      <span class="flight-val">翡翠灣公寓 &amp; 皇冠假日</span>
-    </div>
+    <div><span class="flight-label">住宿</span><span class="flight-val">翡翠灣公寓 &amp; 皇冠假日</span></div>
   </div>
 </div>
 
-<!-- ══════════════ STICKY NAV ══════════════ -->
+<!-- ══ NAV ══ -->
 <nav class="nav" id="main-nav">
   <a href="#day1">Day 1 · 抵達</a>
   <a href="#day2">Day 2 · 太陽世界</a>
@@ -550,12 +229,10 @@
 </nav>
 
 
-<!-- ══════════════════════════════════════
-     DAY 1 · 2026.06.09
-══════════════════════════════════════ -->
+<!-- ════════════════ DAY 1 ════════════════ -->
 <div id="day1">
   <div class="day-hero">
-    <div class="day-hero-bg" style="background-image: url('media/d1-hotel/IMG_3126.JPG')"></div>
+    <div class="day-hero-bg" style="background-image:url('media-webp/d1-hotel/IMG_3126.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 1 · 2026.06.09</div>
@@ -564,10 +241,9 @@
     </div>
   </div>
 
-  <!-- 抵達 + 午餐 + 金剛超市 -->
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d1-arrival/IMG_3101.JPG" alt="抵達富國島">
+      <picture><source srcset="media-webp/d1-arrival/IMG_3101.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3101.JPG" alt="抵達富國島機場，走出來熱浪撲臉" width="1600" height="1200"></picture>
       <span class="split-img-label">10:00 · 通關出發</span>
     </div>
     <div class="split-content">
@@ -577,32 +253,31 @@
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d1-arrival/IMG_3104.JPG" alt="午餐"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-arrival/IMG_3107.JPG" alt="金剛超市"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-arrival/IMG_3108.JPG" alt="紀念品"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d1-arrival/IMG_3104.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3104.JPG" alt="中越式料理午餐" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-arrival/IMG_3107.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3107.JPG" alt="金剛超市外觀" width="1200" height="1600"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d1-arrival/IMG_3108.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3108.JPG" alt="超市內採購紀念品" width="1600" height="1200"></picture></div>
   </div>
 
   <div class="split reverse">
     <div class="split-img">
-      <video preload="none" data-src="media/d1-arrival/IMG_3111.mp4" autoplay muted loop playsinline></video>
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d1-arrival/IMG_3111.jpg" alt="金剛超市內部影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d1-arrival/IMG_3111.mp4" aria-label="播放：金剛超市內部影片"><span>▶</span></button></div>
       <span class="split-img-label">金剛超市</span>
     </div>
-    <div class="split-content" style="background: var(--warm-white)">
+    <div class="split-content" style="background:var(--warm-white)">
       <span class="section-label">金剛超市</span>
       <h3 class="section-title">全島最大超市<br>出來那刻才發現行李超重</h3>
       <p class="section-body">金剛超市是富國島最大的在地賣場，藤編包、竹編包、越南即溶咖啡包……進去的時候說只買一樣，出來的時候提著三袋。我們站在結帳台互看了一眼，決定之後寄船運回台灣。</p>
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-2" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d1-arrival/IMG_3113.JPG" alt="採購"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-arrival/IMG_3167.JPG" alt="戰利品"></div>
+  <div class="photo-grid photo-grid-2" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d1-arrival/IMG_3113.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3113.JPG" alt="採購戰利品" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-arrival/IMG_3167.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-arrival/IMG_3167.JPG" alt="超市外街景" width="1200" height="1600"></picture></div>
   </div>
 
-  <!-- 翡翠灣酒店 -->
-  <div class="day-hero" style="min-height: 350px;">
-    <div class="day-hero-bg" style="background-image: url('media/d1-hotel/IMG_3152.JPG')"></div>
+  <div class="day-hero" style="min-height:350px">
+    <div class="day-hero-bg" style="background-image:url('media-webp/d1-hotel/IMG_3152.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Check In · 15:00</div>
@@ -613,7 +288,7 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d1-hotel/IMG_3135.JPG" alt="酒店游泳池">
+      <picture><source srcset="media-webp/d1-hotel/IMG_3135.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3135.JPG" alt="翡翠灣酒店戶外游泳池" width="1200" height="1600"></picture>
       <span class="split-img-label">飯店設施</span>
     </div>
     <div class="split-content">
@@ -623,52 +298,49 @@
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-4" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3124.JPG" alt="房間"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3126.JPG" alt="陽台"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3132.JPG" alt="設施"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3133.JPG" alt="海景"></div>
+  <div class="photo-grid photo-grid-4" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d1-hotel/IMG_3124.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3124.JPG" alt="客房室內空間" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d1-hotel/IMG_3126.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3126.JPG" alt="面海陽台" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-hotel/IMG_3132.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3132.JPG" alt="酒店設施一角" width="1200" height="1600"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-hotel/IMG_3133.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3133.JPG" alt="酒店公共空間" width="1200" height="1600"></picture></div>
   </div>
 
-  <div class="video-grid video-grid-2" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d1-hotel/IMG_3119.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d1-hotel/IMG_3120.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d1-hotel/IMG_3121.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d1-hotel/IMG_3122.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-2" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d1-hotel/IMG_3119.jpg" alt="酒店入住探索影片 1 封面" width="854" height="480"><button class="vid-play" data-src="media/d1-hotel/IMG_3119.mp4" aria-label="播放：酒店入住探索影片 1"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d1-hotel/IMG_3120.jpg" alt="酒店入住探索影片 2 封面" width="854" height="480"><button class="vid-play" data-src="media/d1-hotel/IMG_3120.mp4" aria-label="播放：酒店入住探索影片 2"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d1-hotel/IMG_3121.jpg" alt="酒店入住探索影片 3 封面" width="854" height="480"><button class="vid-play" data-src="media/d1-hotel/IMG_3121.mp4" aria-label="播放：酒店入住探索影片 3"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d1-hotel/IMG_3122.jpg" alt="酒店入住探索影片 4 封面" width="854" height="480"><button class="vid-play" data-src="media/d1-hotel/IMG_3122.mp4" aria-label="播放：酒店入住探索影片 4"><span>▶</span></button></div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3139.JPG" alt="游泳池"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3152.JPG" alt="酒店景觀"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d1-hotel/IMG_3135.JPG" alt="公共空間"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px">
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-hotel/IMG_3139.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3139.JPG" alt="酒店游泳池側景" width="1200" height="1600"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-hotel/IMG_3152.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3152.JPG" alt="翡翠灣酒店建築全景" width="1200" height="1600"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d1-hotel/IMG_3135.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-hotel/IMG_3135.JPG" alt="戶外設施" width="1200" height="1600"></picture></div>
   </div>
 
-  <!-- 陽東夜市 -->
   <div class="split reverse">
     <div class="split-img">
-      <img loading="lazy" src="media/d1-night/IMG_3164.JPG" alt="陽東夜市">
+      <picture><source srcset="media-webp/d1-night/IMG_3164.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-night/IMG_3164.JPG" alt="陽東夜市燈火通明的攤位" width="1600" height="1200"></picture>
       <span class="split-img-label">陽東夜市</span>
     </div>
-    <div class="split-content" style="background: var(--brown); color: rgba(255,255,255,0.9)">
-      <span class="section-label" style="color: var(--gold-light)">Day 1 · 晚上</span>
-      <h3 class="section-title" style="color: #fff">陽東夜市<br>吃到不知道幾點</h3>
-      <p class="section-body" style="color: rgba(255,255,255,0.75)">夜市是島上最有人味的地方。小商店塞得滿滿的，賣的是各種印著椰子樹的手信，以及我們真的不知道是什麼食材的燒烤串。我們最後在一家賣海鮮的攤子坐下來，點了一桌，拍照後才發現忘記點飲料。</p>
+    <div class="split-content" style="background:var(--brown);color:rgba(255,255,255,.9)">
+      <span class="section-label" style="color:var(--gold-light)">Day 1 · 晚上</span>
+      <h3 class="section-title" style="color:#fff">陽東夜市<br>吃到不知道幾點</h3>
+      <p class="section-body" style="color:rgba(255,255,255,.75)">夜市是島上最有人味的地方。小商店塞得滿滿的，賣的是各種印著椰子樹的手信，以及我們真的不知道是什麼食材的燒烤串。我們最後在一家賣海鮮的攤子坐下來，點了一桌，拍照後才發現忘記點飲料。</p>
     </div>
   </div>
 
-  <div class="full-bleed" style="margin-top: 4px;">
-    <img loading="lazy" src="media/d1-night/IMG_3166.JPG" alt="夜市夜景">
+  <div class="full-bleed" style="margin-top:4px">
+    <picture><source srcset="media-webp/d1-night/IMG_3166.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d1-night/IMG_3166.JPG" alt="陽東夜市夜景街道" width="1600" height="1200"></picture>
     <span class="full-bleed-label">陽東夜市 · 21:00</span>
   </div>
 </div>
 
 
-<!-- ══════════════════════════════════════
-     DAY 2 · 2026.06.10
-══════════════════════════════════════ -->
+<!-- ════════════════ DAY 2 ════════════════ -->
 <div id="day2">
   <div class="day-hero">
-    <div class="day-hero-bg" style="background-image: url('media/d2-sunworld/IMG_3185.JPG')"></div>
+    <div class="day-hero-bg" style="background-image:url('media-webp/d2-sunworld/IMG_3185.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 2 · 2026.06.10</div>
@@ -677,10 +349,9 @@
     </div>
   </div>
 
-  <!-- Sun World -->
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d2-sunworld/IMG_3180.JPG" alt="纜車">
+      <picture><source srcset="media-webp/d2-sunworld/IMG_3180.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3180.JPG" alt="跨海纜車俯瞰翡翠色海面" width="1200" height="1600"></picture>
       <span class="split-img-label">360° 跨海纜車</span>
     </div>
     <div class="split-content">
@@ -690,46 +361,46 @@
     </div>
   </div>
 
-  <div class="video-grid video-grid-3" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3169.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3175.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3177.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3178.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3179.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3181.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-3" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3169.jpg" alt="纜車俯視海面影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3169.mp4" aria-label="播放：纜車俯視海面影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3175.jpg" alt="水上樂園滑道影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3175.mp4" aria-label="播放：水上樂園滑道影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3177.jpg" alt="太陽世界遊樂設施影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3177.mp4" aria-label="播放：太陽世界遊樂設施影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3178.jpg" alt="水上活動影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3178.mp4" aria-label="播放：水上活動影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3179.jpg" alt="纜車車廂內景影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3179.mp4" aria-label="播放：纜車車廂內景影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3181.jpg" alt="樂園景觀影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3181.mp4" aria-label="播放：樂園景觀影片"><span>▶</span></button></div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d2-sunworld/IMG_3174.JPG" alt="樂園"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d2-sunworld/IMG_3185.JPG" alt="水上樂園"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d2-sunworld/IMG_3187.JPG" alt="滑水道"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d2-sunworld/IMG_3174.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3174.JPG" alt="太陽世界樂園建築" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d2-sunworld/IMG_3185.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3185.JPG" alt="水上樂園滑道與藍天" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d2-sunworld/IMG_3187.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3187.JPG" alt="高速滑水道" width="1200" height="1600"></picture></div>
   </div>
 
   <div class="split reverse">
     <div class="split-img">
-      <video preload="none" data-src="media/d2-sunworld/IMG_3191.mp4" autoplay muted loop playsinline></video>
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3191.jpg" alt="木造雲霄飛車行駛影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3191.mp4" aria-label="播放：木造雲霄飛車行駛影片"><span>▶</span></button></div>
       <span class="split-img-label">木造雲霄飛車</span>
     </div>
-    <div class="split-content" style="background: var(--warm-white)">
+    <div class="split-content" style="background:var(--warm-white)">
       <span class="section-label">水上樂園 &amp; 遊樂設施</span>
       <h3 class="section-title">木造雲霄飛車<br>讓人重新認識重力</h3>
       <p class="section-body">六大主題樂園，從親子水樂園到高速水滑道，我們選了最刺激的——木造雲霄飛車「木造雲霄飛車」。爬升時慢得讓人懷疑人生，俯衝時快得讓你懷疑更多。下來的時候腿軟，但心情是好的。</p>
     </div>
   </div>
 
-  <div class="video-grid video-grid-2" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3192.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-sunworld/IMG_3199.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-2" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3192.jpg" alt="樂園遊樂設施影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3192.mp4" aria-label="播放：樂園遊樂設施影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunworld/IMG_3199.jpg" alt="纜車全景影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunworld/IMG_3199.mp4" aria-label="播放：纜車全景影片"><span>▶</span></button></div>
   </div>
 
-  <div class="photo-grid photo-grid-2" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d2-sunworld/IMG_3200.JPG" alt="樂園一景"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d2-sunworld/IMG_3202.JPG" alt="夕陽纜車"></div>
+  <div class="photo-grid photo-grid-2" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d2-sunworld/IMG_3200.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3200.JPG" alt="太陽世界全景" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d2-sunworld/IMG_3202.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunworld/IMG_3202.JPG" alt="下午纜車搭乘" width="1600" height="1200"></picture></div>
   </div>
 
-  <!-- 日落小鎮 -->
-  <div class="day-hero" style="min-height: 300px;">
-    <div class="day-hero-bg" style="background-image: url('media/d2-sunset/IMG_3283.JPG')"></div>
+  <!-- Day 2 日落小鎮 -->
+  <div class="day-hero" style="min-height:300px">
+    <div class="day-hero-bg" style="background-image:url('media-webp/d2-sunset/IMG_3283.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 2 · 下午</div>
@@ -740,7 +411,7 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d2-sunset/IMG_3261.JPG" alt="日落小鎮">
+      <picture><source srcset="media-webp/d2-sunset/IMG_3261.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3261.JPG" alt="日落小鎮中央村鐘樓" width="1200" height="1600"></picture>
       <span class="split-img-label">中央村鐘樓</span>
     </div>
     <div class="split-content">
@@ -750,52 +421,55 @@
     </div>
   </div>
 
-  <!-- BIG masonry gallery for sunset town -->
-  <div class="masonry" style="padding: 4px; gap: 4px;">
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3203.JPG" alt="日落小鎮"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3205.JPG" alt="彩色建築"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3209.JPG" alt="街道"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3211.JPG" alt="燈塔"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3213.JPG" alt="廣場"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3217.JPG" alt="彩繪牆"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3219.JPG" alt="小路"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3220.JPG" alt="夕陽"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3223.JPG" alt="橋"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3224.JPG" alt="夜景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3226.JPG" alt="人群"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3230.JPG" alt="海邊"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3232.JPG" alt="地中海風情"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3235.JPG" alt="彩色房子"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3237.JPG" alt="廣場噴水"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3239.JPG" alt="黃昏小鎮"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3242.JPG" alt="鐘樓"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3244.JPG" alt="橘色天空"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3272.JPG" alt="夕陽剪影"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3283.JPG" alt="親吻橋"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3292.JPG" alt="全景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3297.JPG" alt="夕陽入海"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3301.JPG" alt="歐式街道"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3304.JPG" alt="夜幕降臨"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3307.JPG" alt="燈火通明"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3308.JPG" alt="市集入口"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3309.JPG" alt="街頭表演"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3312.JPG" alt="特色建築"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3331.JPG" alt="夜市燈光"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3333.JPG" alt="市集人群"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3334.JPG" alt="文創商品"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3336.JPG" alt="越南特色"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3337.JPG" alt="攤位小物"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3338.JPG" alt="手工藝品"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3339.JPG" alt="市集一角"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d2-sunset/IMG_3340.JPG" alt="夜色歐風市集"></div>
+  <!-- LIGHTBOX GALLERY: d2-sunset -->
+  <div class="gallery" data-gallery="sunset" role="group" aria-label="日落小鎮相簿">
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3203.webp" data-jpg="media/d2-sunset/IMG_3203.JPG" data-alt="日落小鎮入口" aria-label="放大：日落小鎮入口"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3203.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3203.JPG" alt="日落小鎮入口" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3205.webp" data-jpg="media/d2-sunset/IMG_3205.JPG" data-alt="彩色建築立面" aria-label="放大：彩色建築立面"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3205.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3205.JPG" alt="彩色建築立面" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3209.webp" data-jpg="media/d2-sunset/IMG_3209.JPG" data-alt="歐風街道" aria-label="放大：歐風街道"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3209.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3209.JPG" alt="歐風街道" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3211.webp" data-jpg="media/d2-sunset/IMG_3211.JPG" data-alt="地中海燈塔" aria-label="放大：地中海燈塔"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3211.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3211.JPG" alt="地中海燈塔" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3213.webp" data-jpg="media/d2-sunset/IMG_3213.JPG" data-alt="廣場噴水" aria-label="放大：廣場噴水"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3213.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3213.JPG" alt="廣場噴水" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3217.webp" data-jpg="media/d2-sunset/IMG_3217.JPG" data-alt="彩繪牆" aria-label="放大：彩繪牆"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3217.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3217.JPG" alt="彩繪牆" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3219.webp" data-jpg="media/d2-sunset/IMG_3219.JPG" data-alt="轉角小路" aria-label="放大：轉角小路"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3219.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3219.JPG" alt="轉角小路" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3220.webp" data-jpg="media/d2-sunset/IMG_3220.JPG" data-alt="橘色天空" aria-label="放大：橘色天空"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3220.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3220.JPG" alt="橘色天空" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3223.webp" data-jpg="media/d2-sunset/IMG_3223.JPG" data-alt="親吻橋" aria-label="放大：親吻橋"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3223.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3223.JPG" alt="親吻橋" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3224.webp" data-jpg="media/d2-sunset/IMG_3224.JPG" data-alt="日落前" aria-label="放大：日落前"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3224.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3224.JPG" alt="日落前" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3226.webp" data-jpg="media/d2-sunset/IMG_3226.JPG" data-alt="海邊倒影" aria-label="放大：海邊倒影"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3226.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3226.JPG" alt="海邊倒影" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3230.webp" data-jpg="media/d2-sunset/IMG_3230.JPG" data-alt="歐式廣場" aria-label="放大：歐式廣場"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3230.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3230.JPG" alt="歐式廣場" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3232.webp" data-jpg="media/d2-sunset/IMG_3232.JPG" data-alt="地中海風情" aria-label="放大：地中海風情"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3232.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3232.JPG" alt="地中海風情" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3235.webp" data-jpg="media/d2-sunset/IMG_3235.JPG" data-alt="彩色房子" aria-label="放大：彩色房子"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3235.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3235.JPG" alt="彩色房子" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3237.webp" data-jpg="media/d2-sunset/IMG_3237.JPG" data-alt="廣場夜色" aria-label="放大：廣場夜色"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3237.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3237.JPG" alt="廣場夜色" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3239.webp" data-jpg="media/d2-sunset/IMG_3239.JPG" data-alt="黃昏小鎮" aria-label="放大：黃昏小鎮"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3239.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3239.JPG" alt="黃昏小鎮" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3242.webp" data-jpg="media/d2-sunset/IMG_3242.JPG" data-alt="鐘樓近景" aria-label="放大：鐘樓近景"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3242.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3242.JPG" alt="鐘樓近景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3244.webp" data-jpg="media/d2-sunset/IMG_3244.JPG" data-alt="橘紅天空" aria-label="放大：橘紅天空"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3244.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3244.JPG" alt="橘紅天空" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3261.webp" data-jpg="media/d2-sunset/IMG_3261.JPG" data-alt="夕陽剪影" aria-label="放大：夕陽剪影"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3261.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3261.JPG" alt="夕陽剪影" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3272.webp" data-jpg="media/d2-sunset/IMG_3272.JPG" data-alt="彩色建築群" aria-label="放大：彩色建築群"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3272.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3272.JPG" alt="彩色建築群" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3283.webp" data-jpg="media/d2-sunset/IMG_3283.JPG" data-alt="Kiss Bridge 親吻橋" aria-label="放大：Kiss Bridge 親吻橋"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3283.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3283.JPG" alt="Kiss Bridge 親吻橋" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3292.webp" data-jpg="media/d2-sunset/IMG_3292.JPG" data-alt="全景日落" aria-label="放大：全景日落"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3292.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3292.JPG" alt="全景日落" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3297.webp" data-jpg="media/d2-sunset/IMG_3297.JPG" data-alt="太陽入海" aria-label="放大：太陽入海"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3297.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3297.JPG" alt="太陽入海" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3301.webp" data-jpg="media/d2-sunset/IMG_3301.JPG" data-alt="歐風街巷" aria-label="放大：歐風街巷"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3301.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3301.JPG" alt="歐風街巷" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3304.webp" data-jpg="media/d2-sunset/IMG_3304.JPG" data-alt="夜幕降臨" aria-label="放大：夜幕降臨"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3304.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3304.JPG" alt="夜幕降臨" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3307.webp" data-jpg="media/d2-sunset/IMG_3307.JPG" data-alt="燈火通明" aria-label="放大：燈火通明"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3307.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3307.JPG" alt="燈火通明" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3308.webp" data-jpg="media/d2-sunset/IMG_3308.JPG" data-alt="市集入口" aria-label="放大：市集入口"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3308.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3308.JPG" alt="市集入口" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3309.webp" data-jpg="media/d2-sunset/IMG_3309.JPG" data-alt="街頭藝術" aria-label="放大：街頭藝術"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3309.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3309.JPG" alt="街頭藝術" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3312.webp" data-jpg="media/d2-sunset/IMG_3312.JPG" data-alt="特色建築" aria-label="放大：特色建築"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3312.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3312.JPG" alt="特色建築" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3331.webp" data-jpg="media/d2-sunset/IMG_3331.JPG" data-alt="夜市燈光" aria-label="放大：夜市燈光"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3331.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3331.JPG" alt="夜市燈光" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3333.webp" data-jpg="media/d2-sunset/IMG_3333.JPG" data-alt="市集人群" aria-label="放大：市集人群"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3333.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3333.JPG" alt="市集人群" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3334.webp" data-jpg="media/d2-sunset/IMG_3334.JPG" data-alt="文創商品" aria-label="放大：文創商品"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3334.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3334.JPG" alt="文創商品" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3336.webp" data-jpg="media/d2-sunset/IMG_3336.JPG" data-alt="越南特色" aria-label="放大：越南特色"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3336.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3336.JPG" alt="越南特色" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3337.webp" data-jpg="media/d2-sunset/IMG_3337.JPG" data-alt="攤位小物" aria-label="放大：攤位小物"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3337.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3337.JPG" alt="攤位小物" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3338.webp" data-jpg="media/d2-sunset/IMG_3338.JPG" data-alt="手工藝品" aria-label="放大：手工藝品"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3338.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3338.JPG" alt="手工藝品" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3339.webp" data-jpg="media/d2-sunset/IMG_3339.JPG" data-alt="市集一角" aria-label="放大：市集一角"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3339.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3339.JPG" alt="市集一角" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d2-sunset/IMG_3340.webp" data-jpg="media/d2-sunset/IMG_3340.JPG" data-alt="歐風夜市" aria-label="放大：歐風夜市"><picture><source srcset="media-webp/d2-sunset/thumb_IMG_3340.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-sunset/IMG_3340.JPG" alt="歐風夜市" width="300" height="400"></picture></button>
   </div>
 
-  <div class="full-bleed" style="margin-top: 4px;">
-    <video preload="none" data-src="media/d2-sunset/IMG_3299.mp4" controls muted loop playsinline style="width:100%; height: clamp(250px, 40vw, 550px); object-fit: cover; display: block;"></video>
-    <span class="full-bleed-label">日落小鎮 · 黃昏時刻</span>
+  <div class="vid-bleed" style="margin-top:4px">
+    <div class="vid-wrap">
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-sunset/IMG_3299.jpg" alt="日落小鎮黃昏時刻影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-sunset/IMG_3299.mp4" aria-label="播放：日落小鎮黃昏時刻影片"><span>▶</span></button></div>
+    </div>
+    <span class="vid-bleed-label">日落小鎮 · 黃昏時刻</span>
   </div>
 
-  <!-- 海洋之吻 & SPA -->
+  <!-- 海洋之吻 -->
   <div class="quote">
     <p class="quote-text">「表演結束那一刻，60 位藝術家站在台上謝幕，煙火升空——我們回頭互看：你也不知道剛剛看了什麼對嗎？」</p>
     <p class="quote-attr">— Kiss of the Sea · 21:00</p>
@@ -803,7 +477,7 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d2-show/IMG_3313.JPG" alt="海洋之吻秀">
+      <picture><source srcset="media-webp/d2-show/IMG_3313.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-show/IMG_3313.JPG" alt="海洋之吻表演舞台燈光" width="1600" height="1200"></picture>
       <span class="split-img-label">海洋之吻</span>
     </div>
     <div class="split-content">
@@ -813,44 +487,42 @@
     </div>
   </div>
 
-  <div class="video-grid video-grid-2" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d2-show/IMG_3318.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-show/IMG_3319.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-show/IMG_3320.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d2-show/IMG_3324.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-2" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-show/IMG_3318.jpg" alt="海洋之吻水舞表演影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-show/IMG_3318.mp4" aria-label="播放：海洋之吻水舞表演影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-show/IMG_3319.jpg" alt="表演火焰特效影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-show/IMG_3319.mp4" aria-label="播放：表演火焰特效影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-show/IMG_3320.jpg" alt="表演精彩片段影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-show/IMG_3320.mp4" aria-label="播放：表演精彩片段影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-show/IMG_3324.jpg" alt="烟火升空影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-show/IMG_3324.mp4" aria-label="播放：烟火升空影片"><span>▶</span></button></div>
   </div>
 
-  <div class="split reverse" style="margin-top: 4px;">
+  <div class="split reverse" style="margin-top:4px">
     <div class="split-img">
-      <video preload="none" data-src="media/d2-show/IMG_3326.mp4" autoplay muted loop playsinline></video>
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d2-show/IMG_3326.jpg" alt="SPA 按摩房間影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d2-show/IMG_3326.mp4" aria-label="播放：SPA 按摩房間影片"><span>▶</span></button></div>
       <span class="split-img-label">SPA · 放空宇宙</span>
     </div>
-    <div class="split-content" style="background: var(--warm-white)">
+    <div class="split-content" style="background:var(--warm-white)">
       <span class="section-label">SPA</span>
       <h3 class="section-title">秀看完了<br>去 SPA 充電</h3>
       <p class="section-body">海洋之吻結束，夜還很長。SPA 預約了全身按摩，師傅的手法很穩，燈光很暗，背景音樂是海浪聲。躺下去的時候還在想明天行程，起來之後什麼都忘了。</p>
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px; margin-top: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d2-show/IMG_3316.JPG" alt="表演舞台"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d2-show/IMG_3317.JPG" alt="煙火"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d2-show/IMG_3325.JPG" alt="表演特效"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px;margin-top:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d2-show/IMG_3316.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-show/IMG_3316.JPG" alt="表演煙火效果" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d2-show/IMG_3317.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-show/IMG_3317.JPG" alt="海洋之吻舞台全景" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d2-show/IMG_3325.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-show/IMG_3325.JPG" alt="表演演員水中特效" width="1600" height="1200"></picture></div>
   </div>
 
-  <div class="full-bleed" style="margin-top: 4px;">
-    <img loading="lazy" src="media/d2-show/IMG_3327.JPG" alt="海洋之吻尾場">
+  <div class="full-bleed" style="margin-top:4px">
+    <picture><source srcset="media-webp/d2-show/IMG_3327.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d2-show/IMG_3327.JPG" alt="海洋之吻謝幕時煙火" width="1600" height="1200"></picture>
     <span class="full-bleed-label">Kiss of the Sea · 21:40 謝幕</span>
   </div>
 </div>
 
 
-<!-- ══════════════════════════════════════
-     DAY 3 · 2026.06.11
-══════════════════════════════════════ -->
+<!-- ════════════════ DAY 3 ════════════════ -->
 <div id="day3">
   <div class="day-hero">
-    <div class="day-hero-bg" style="background-image: url('media/d3-zoo/IMG_3375.JPG')"></div>
+    <div class="day-hero-bg" style="background-image:url('media-webp/d3-zoo/IMG_3375.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 3 · 2026.06.11</div>
@@ -859,10 +531,9 @@
     </div>
   </div>
 
-  <!-- 珍珠野生動物園 -->
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d3-zoo/IMG_3369.JPG" alt="Safari 動物園">
+      <picture><source srcset="media-webp/d3-zoo/IMG_3369.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-zoo/IMG_3369.JPG" alt="珍珠野生動物園 Safari 遊獵車出發" width="1200" height="1600"></picture>
       <span class="split-img-label">Safari 遊獵車</span>
     </div>
     <div class="split-content">
@@ -872,22 +543,22 @@
     </div>
   </div>
 
-  <div class="video-grid video-grid-3" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d3-zoo/IMG_3371.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d3-zoo/IMG_3376.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d3-zoo/IMG_3447.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-3" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-zoo/IMG_3371.jpg" alt="動物園遊獵車行駛影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-zoo/IMG_3371.mp4" aria-label="播放：動物園遊獵車行駛影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-zoo/IMG_3376.jpg" alt="動物近距離互動影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-zoo/IMG_3376.mp4" aria-label="播放：動物近距離互動影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-zoo/IMG_3447.jpg" alt="Safari 區動物群影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-zoo/IMG_3447.mp4" aria-label="播放：Safari 區動物群影片"><span>▶</span></button></div>
   </div>
 
-  <div class="photo-grid photo-grid-4" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d3-zoo/IMG_3365.JPG" alt="動物"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d3-zoo/IMG_3368.JPG" alt="動物"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d3-zoo/IMG_3375.JPG" alt="長頸鹿"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d3-zoo/IMG_3448.JPG" alt="動物園景色"></div>
+  <div class="photo-grid photo-grid-4" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d3-zoo/IMG_3365.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-zoo/IMG_3365.JPG" alt="ZOO 區珍稀動物" width="1600" height="1200"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d3-zoo/IMG_3368.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-zoo/IMG_3368.JPG" alt="靈長類動物近景" width="1200" height="1600"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d3-zoo/IMG_3375.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-zoo/IMG_3375.JPG" alt="長頸鹿優雅低頭" width="1200" height="1600"></picture></div>
+    <div class="photo-item portrait"><picture><source srcset="media-webp/d3-zoo/IMG_3448.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-zoo/IMG_3448.JPG" alt="動物園景觀" width="1200" height="1600"></picture></div>
   </div>
 
   <!-- 富國大世界 -->
-  <div class="day-hero" style="min-height: 300px; margin-top: 2px;">
-    <div class="day-hero-bg" style="background-image: url('media/d3-grandworld/IMG_3492.JPG')"></div>
+  <div class="day-hero" style="min-height:300px;margin-top:2px">
+    <div class="day-hero-bg" style="background-image:url('media-webp/d3-grandworld/IMG_3492.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 3 · 下午</div>
@@ -898,7 +569,7 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d3-grandworld/IMG_3484.JPG" alt="富國大世界">
+      <picture><source srcset="media-webp/d3-grandworld/IMG_3484.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3484.JPG" alt="竹子傳奇建築外觀" width="1200" height="1600"></picture>
       <span class="split-img-label">竹子傳奇</span>
     </div>
     <div class="split-content">
@@ -908,54 +579,54 @@
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d3-grandworld/IMG_3449.JPG" alt="大世界入口"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d3-grandworld/IMG_3466.JPG" alt="建築外觀"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d3-grandworld/IMG_3469.JPG" alt="竹子建築"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d3-grandworld/IMG_3449.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3449.JPG" alt="富國大世界入口廣場" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d3-grandworld/IMG_3466.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3466.JPG" alt="歐式建築立面" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d3-grandworld/IMG_3469.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3469.JPG" alt="竹構建築細節" width="1600" height="1200"></picture></div>
   </div>
 
-  <div class="video-grid video-grid-2" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d3-grandworld/IMG_3455.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d3-grandworld/IMG_3482.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-2" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-grandworld/IMG_3455.jpg" alt="富國大世界夜景影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-grandworld/IMG_3455.mp4" aria-label="播放：富國大世界夜景影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-grandworld/IMG_3482.jpg" alt="貢多拉河道影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-grandworld/IMG_3482.mp4" aria-label="播放：貢多拉河道影片"><span>▶</span></button></div>
   </div>
 
-  <div class="split reverse" style="margin-top: 2px;">
+  <div class="split reverse" style="margin-top:2px">
     <div class="split-img">
-      <img loading="lazy" src="media/d3-grandworld/IMG_3502.JPG" alt="貢多拉">
+      <picture><source srcset="media-webp/d3-grandworld/IMG_3502.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3502.JPG" alt="義式風情貢多拉在運河上" width="1600" height="1200"></picture>
       <span class="split-img-label">義式風情貢多拉</span>
     </div>
-    <div class="split-content" style="background: var(--warm-white)">
+    <div class="split-content" style="background:var(--warm-white)">
       <span class="section-label">運河貢多拉</span>
       <h3 class="section-title">400 公尺的<br>越南版威尼斯</h3>
       <p class="section-body">義式風情貢多拉沿著 400 公尺的仿威尼斯運河行進，兩岸是色彩繽紛的建築、穿梭的雜耍表演者，以及認真拍照的旅客。坐在船上的那幾分鐘，我們的方向是威尼斯，到達的目的地是越南。就這樣吧，世界本來就是可以被想像的。</p>
     </div>
   </div>
 
-  <!-- Grand World Gallery -->
-  <div class="masonry" style="padding: 4px; margin-top: 4px;">
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3479.JPG" alt="大世界廣場"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3481.JPG" alt="夜色初現"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3492.JPG" alt="運河景色"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3494.JPG" alt="表演廣場"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3499.JPG" alt="竹構細節"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3503.JPG" alt="貢多拉近景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3506.JPG" alt="大世界夜景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3507.JPG" alt="燈火闌珊"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3508.JPG" alt="河邊建築"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3509.JPG" alt="橋上夕陽"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3514.JPG" alt="街道燈光"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3515.JPG" alt="廣場夜景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3537.JPG" alt="越南式裝置"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3538.JPG" alt="大世界全景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3540.JPG" alt="燈光秀準備"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3542.JPG" alt="威尼斯鐘樓"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3544.JPG" alt="運河倒影"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-grandworld/IMG_3554.JPG" alt="燈光裝置"></div>
+  <!-- LIGHTBOX GALLERY: d3-grandworld -->
+  <div class="gallery" data-gallery="grandworld" role="group" aria-label="富國大世界相簿">
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3479.webp" data-jpg="media/d3-grandworld/IMG_3479.JPG" data-alt="大世界廣場" aria-label="放大：大世界廣場"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3479.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3479.JPG" alt="大世界廣場" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3481.webp" data-jpg="media/d3-grandworld/IMG_3481.JPG" data-alt="夜色初現" aria-label="放大：夜色初現"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3481.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3481.JPG" alt="夜色初現" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3492.webp" data-jpg="media/d3-grandworld/IMG_3492.JPG" data-alt="運河景色" aria-label="放大：運河景色"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3492.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3492.JPG" alt="運河景色" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3494.webp" data-jpg="media/d3-grandworld/IMG_3494.JPG" data-alt="表演廣場" aria-label="放大：表演廣場"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3494.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3494.JPG" alt="表演廣場" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3499.webp" data-jpg="media/d3-grandworld/IMG_3499.JPG" data-alt="竹構細節" aria-label="放大：竹構細節"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3499.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3499.JPG" alt="竹構細節" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3502.webp" data-jpg="media/d3-grandworld/IMG_3502.JPG" data-alt="貢多拉近景" aria-label="放大：貢多拉近景"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3502.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3502.JPG" alt="貢多拉近景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3503.webp" data-jpg="media/d3-grandworld/IMG_3503.JPG" data-alt="運河倒影" aria-label="放大：運河倒影"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3503.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3503.JPG" alt="運河倒影" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3506.webp" data-jpg="media/d3-grandworld/IMG_3506.JPG" data-alt="大世界夜景" aria-label="放大：大世界夜景"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3506.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3506.JPG" alt="大世界夜景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3507.webp" data-jpg="media/d3-grandworld/IMG_3507.JPG" data-alt="燈火闌珊" aria-label="放大：燈火闌珊"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3507.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3507.JPG" alt="燈火闌珊" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3508.webp" data-jpg="media/d3-grandworld/IMG_3508.JPG" data-alt="河邊建築" aria-label="放大：河邊建築"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3508.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3508.JPG" alt="河邊建築" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3509.webp" data-jpg="media/d3-grandworld/IMG_3509.JPG" data-alt="橋上景色" aria-label="放大：橋上景色"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3509.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3509.JPG" alt="橋上景色" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3514.webp" data-jpg="media/d3-grandworld/IMG_3514.JPG" data-alt="街道燈光" aria-label="放大：街道燈光"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3514.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3514.JPG" alt="街道燈光" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3515.webp" data-jpg="media/d3-grandworld/IMG_3515.JPG" data-alt="廣場夜景" aria-label="放大：廣場夜景"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3515.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3515.JPG" alt="廣場夜景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3537.webp" data-jpg="media/d3-grandworld/IMG_3537.JPG" data-alt="越南裝置藝術" aria-label="放大：越南裝置藝術"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3537.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3537.JPG" alt="越南裝置藝術" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3538.webp" data-jpg="media/d3-grandworld/IMG_3538.JPG" data-alt="大世界全景" aria-label="放大：大世界全景"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3538.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3538.JPG" alt="大世界全景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3540.webp" data-jpg="media/d3-grandworld/IMG_3540.JPG" data-alt="燈光秀" aria-label="放大：燈光秀"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3540.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3540.JPG" alt="燈光秀" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3542.webp" data-jpg="media/d3-grandworld/IMG_3542.JPG" data-alt="威尼斯鐘樓" aria-label="放大：威尼斯鐘樓"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3542.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3542.JPG" alt="威尼斯鐘樓" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-grandworld/IMG_3544.webp" data-jpg="media/d3-grandworld/IMG_3544.JPG" data-alt="運河倒影" aria-label="放大：運河倒影"><picture><source srcset="media-webp/d3-grandworld/thumb_IMG_3544.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-grandworld/IMG_3544.JPG" alt="運河倒影" width="400" height="300"></picture></button>
   </div>
 
   <!-- 皇家飯店 -->
-  <div class="day-hero" style="min-height: 300px; margin-top: 2px;">
-    <div class="day-hero-bg" style="background-image: url('media/d3-hotel/IMG_3792.JPG')"></div>
+  <div class="day-hero" style="min-height:300px;margin-top:2px">
+    <div class="day-hero-bg" style="background-image:url('media-webp/d3-hotel/IMG_3792.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Check In · 19:00</div>
@@ -966,7 +637,7 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d3-hotel/IMG_3591.JPG" alt="皇冠飯店游泳池">
+      <picture><source srcset="media-webp/d3-hotel/IMG_3591.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3591.JPG" alt="皇冠假日無邊際泳池面海景觀" width="1200" height="1600"></picture>
       <span class="split-img-label">Starbay 無邊際泳池</span>
     </div>
     <div class="split-content">
@@ -976,57 +647,53 @@
     </div>
   </div>
 
-  <div class="video-grid video-grid-3" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d3-hotel/IMG_3518.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d3-hotel/IMG_3535.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d3-hotel/IMG_3571.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-3" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-hotel/IMG_3518.jpg" alt="皇冠假日飯店設施影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-hotel/IMG_3518.mp4" aria-label="播放：皇冠假日飯店設施影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-hotel/IMG_3535.jpg" alt="泳池夜景影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-hotel/IMG_3535.mp4" aria-label="播放：泳池夜景影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d3-hotel/IMG_3571.jpg" alt="飯店環境影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d3-hotel/IMG_3571.mp4" aria-label="播放：飯店環境影片"><span>▶</span></button></div>
   </div>
 
-  <!-- Hotel photo grid - lots of photos -->
-  <div class="hotel-strip" style="padding: 4px; gap: 3px;">
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3532.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3565.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3566.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3572.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3631.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3640.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3642.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3654.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3673.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3675.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3733.JPG" alt="飯店"></div>
-    <div class="photo-item square"><img loading="lazy" src="media/d3-hotel/IMG_3747.JPG" alt="飯店"></div>
-  </div>
-
-  <div class="masonry" style="padding: 4px;">
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3767.JPG" alt="皇冠假日"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3785.JPG" alt="海景房"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3792.JPG" alt="泳池"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3830.JPG" alt="早餐"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3839.JPG" alt="飯店景色"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3858.JPG" alt="飯店設施"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3863.JPG" alt="飯店一角"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3865.JPG" alt="房間"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3867.JPG" alt="陽台"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3871.JPG" alt="夕陽"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3872.JPG" alt="海景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3884.JPG" alt="飯店夜景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_3894.JPG" alt="飯店大廳"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_4014.JPG" alt="日出"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_4023.JPG" alt="早晨海景"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_4024.JPG" alt="海邊早晨"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_4030.JPG" alt="早餐時光"></div>
-    <div class="masonry-item"><img loading="lazy" src="media/d3-hotel/IMG_4040.JPG" alt="最後一眼海"></div>
+  <!-- LIGHTBOX GALLERY: d3-hotel -->
+  <div class="gallery" data-gallery="hotel" role="group" aria-label="皇冠假日相簿" style="margin-top:4px">
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3532.webp" data-jpg="media/d3-hotel/IMG_3532.JPG" data-alt="飯店走廊" aria-label="放大：飯店走廊"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3532.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3532.JPG" alt="飯店走廊" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3565.webp" data-jpg="media/d3-hotel/IMG_3565.JPG" data-alt="客房一角" aria-label="放大：客房一角"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3565.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3565.JPG" alt="客房一角" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3566.webp" data-jpg="media/d3-hotel/IMG_3566.JPG" data-alt="床頭燈光" aria-label="放大：床頭燈光"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3566.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3566.JPG" alt="床頭燈光" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3572.webp" data-jpg="media/d3-hotel/IMG_3572.JPG" data-alt="海景陽台" aria-label="放大：海景陽台"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3572.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3572.JPG" alt="海景陽台" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3591.webp" data-jpg="media/d3-hotel/IMG_3591.JPG" data-alt="無邊際泳池" aria-label="放大：無邊際泳池"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3591.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3591.JPG" alt="無邊際泳池" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3631.webp" data-jpg="media/d3-hotel/IMG_3631.JPG" data-alt="泳池景觀" aria-label="放大：泳池景觀"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3631.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3631.JPG" alt="泳池景觀" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3640.webp" data-jpg="media/d3-hotel/IMG_3640.JPG" data-alt="夜晚泳池" aria-label="放大：夜晚泳池"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3640.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3640.JPG" alt="夜晚泳池" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3642.webp" data-jpg="media/d3-hotel/IMG_3642.JPG" data-alt="客房夜景" aria-label="放大：客房夜景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3642.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3642.JPG" alt="客房夜景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3654.webp" data-jpg="media/d3-hotel/IMG_3654.JPG" data-alt="早餐現場" aria-label="放大：早餐現場"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3654.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3654.JPG" alt="早餐現場" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3673.webp" data-jpg="media/d3-hotel/IMG_3673.JPG" data-alt="戶外空間" aria-label="放大：戶外空間"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3673.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3673.JPG" alt="戶外空間" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3675.webp" data-jpg="media/d3-hotel/IMG_3675.JPG" data-alt="泳池側景" aria-label="放大：泳池側景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3675.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3675.JPG" alt="泳池側景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3733.webp" data-jpg="media/d3-hotel/IMG_3733.JPG" data-alt="飯店大廳" aria-label="放大：飯店大廳"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3733.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3733.JPG" alt="飯店大廳" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3747.webp" data-jpg="media/d3-hotel/IMG_3747.JPG" data-alt="走廊" aria-label="放大：走廊"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3747.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3747.JPG" alt="走廊" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3767.webp" data-jpg="media/d3-hotel/IMG_3767.JPG" data-alt="海景" aria-label="放大：海景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3767.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3767.JPG" alt="海景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3785.webp" data-jpg="media/d3-hotel/IMG_3785.JPG" data-alt="房間全景" aria-label="放大：房間全景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3785.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3785.JPG" alt="房間全景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3792.webp" data-jpg="media/d3-hotel/IMG_3792.JPG" data-alt="無邊際泳池全景" aria-label="放大：無邊際泳池全景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3792.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3792.JPG" alt="無邊際泳池全景" width="400" height="300"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3830.webp" data-jpg="media/d3-hotel/IMG_3830.JPG" data-alt="早晨客房" aria-label="放大：早晨客房"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3830.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3830.JPG" alt="早晨客房" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3839.webp" data-jpg="media/d3-hotel/IMG_3839.JPG" data-alt="早餐" aria-label="放大：早餐"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3839.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3839.JPG" alt="早餐" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3858.webp" data-jpg="media/d3-hotel/IMG_3858.JPG" data-alt="飯店設施" aria-label="放大：飯店設施"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3858.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3858.JPG" alt="飯店設施" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3863.webp" data-jpg="media/d3-hotel/IMG_3863.JPG" data-alt="側翼建築" aria-label="放大：側翼建築"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3863.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3863.JPG" alt="側翼建築" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3865.webp" data-jpg="media/d3-hotel/IMG_3865.JPG" data-alt="客房海景" aria-label="放大：客房海景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3865.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3865.JPG" alt="客房海景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3867.webp" data-jpg="media/d3-hotel/IMG_3867.JPG" data-alt="陽台早晨" aria-label="放大：陽台早晨"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3867.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3867.JPG" alt="陽台早晨" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3871.webp" data-jpg="media/d3-hotel/IMG_3871.JPG" data-alt="夕陽光線" aria-label="放大：夕陽光線"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3871.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3871.JPG" alt="夕陽光線" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3872.webp" data-jpg="media/d3-hotel/IMG_3872.JPG" data-alt="海景長廊" aria-label="放大：海景長廊"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3872.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3872.JPG" alt="海景長廊" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3884.webp" data-jpg="media/d3-hotel/IMG_3884.JPG" data-alt="飯店夜景" aria-label="放大：飯店夜景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3884.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3884.JPG" alt="飯店夜景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_3894.webp" data-jpg="media/d3-hotel/IMG_3894.JPG" data-alt="大廳裝置" aria-label="放大：大廳裝置"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_3894.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_3894.JPG" alt="大廳裝置" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_4014.webp" data-jpg="media/d3-hotel/IMG_4014.JPG" data-alt="日出海景" aria-label="放大：日出海景"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_4014.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_4014.JPG" alt="日出海景" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_4023.webp" data-jpg="media/d3-hotel/IMG_4023.JPG" data-alt="早晨泳池" aria-label="放大：早晨泳池"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_4023.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_4023.JPG" alt="早晨泳池" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_4024.webp" data-jpg="media/d3-hotel/IMG_4024.JPG" data-alt="早晨海邊" aria-label="放大：早晨海邊"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_4024.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_4024.JPG" alt="早晨海邊" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_4030.webp" data-jpg="media/d3-hotel/IMG_4030.JPG" data-alt="早餐時光" aria-label="放大：早餐時光"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_4030.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_4030.JPG" alt="早餐時光" width="300" height="400"></picture></button>
+    <button class="gal-item" data-webp="media-webp/d3-hotel/IMG_4040.webp" data-jpg="media/d3-hotel/IMG_4040.JPG" data-alt="最後一眼海" aria-label="放大：最後一眼海"><picture><source srcset="media-webp/d3-hotel/thumb_IMG_4040.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d3-hotel/IMG_4040.JPG" alt="最後一眼海" width="400" height="300"></picture></button>
   </div>
 </div>
 
 
-<!-- ══════════════════════════════════════
-     DAY 4 · 2026.06.12
-══════════════════════════════════════ -->
+<!-- ════════════════ DAY 4 ════════════════ -->
 <div id="day4">
   <div class="day-hero">
-    <div class="day-hero-bg" style="background-image: url('media/d4-vinwonders/IMG_3600.JPG')"></div>
+    <div class="day-hero-bg" style="background-image:url('media-webp/d4-vinwonders/IMG_3600.webp')"></div>
     <div class="day-hero-overlay"></div>
     <div class="day-hero-content">
       <div class="day-badge">Day 4 · 2026.06.12</div>
@@ -1037,128 +704,184 @@
 
   <div class="split">
     <div class="split-img">
-      <img loading="lazy" src="media/d4-vinwonders/IMG_3605.JPG" alt="VinWonders">
+      <picture><source srcset="media-webp/d4-vinwonders/IMG_3605.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3605.JPG" alt="珍珠奇幻樂園入口主建築" width="1200" height="1600"></picture>
       <span class="split-img-label">珍珠奇幻樂園</span>
     </div>
     <div class="split-content">
       <span class="section-label">Day 4 · 全天</span>
       <h3 class="section-title">珍珠奇幻樂園<br>VinWonders</h3>
-      <p class="section-body">2014 年開幕，佔地 17 萬平方公尺，全越南西南部規模最大的遊樂園。巨型海龜水族館讓人懷疑自己誤入了美人魚的家，室外遊樂區的雲霄飛車讓人忘記自己不是二十歲。水上樂園的滑道特別溫柔地告訴你：你從頭到腳溼了，尊嚴留在底部的水池。下午可以坐遊覽車提早回飯店，我們選擇了留下來，繼續。</p>
+      <p class="section-body">2014 年開幕，佔地 17 萬平方公尺，全越南西南部規模最大的遊樂園。巨型海龜水族館讓人懷疑自己誤入了美人魚的家，室外遊樂區的雲霄飛車讓人忘記自己不是二十歲。水上樂園的滑道特別溫柔地告訴你：你從頭到腳溼了，尊嚴留在底部的水池。</p>
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-3" style="padding: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d4-vinwonders/IMG_3598.JPG" alt="樂園入口"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d4-vinwonders/IMG_3600.JPG" alt="水族館"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d4-vinwonders/IMG_3602.JPG" alt="遊樂設施"></div>
+  <div class="photo-grid photo-grid-3" style="padding:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d4-vinwonders/IMG_3598.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3598.JPG" alt="樂園入口廣場" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d4-vinwonders/IMG_3600.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3600.JPG" alt="巨型海龜水族館外觀" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d4-vinwonders/IMG_3602.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3602.JPG" alt="室外遊樂設施" width="1600" height="1200"></picture></div>
   </div>
 
-  <div class="video-grid video-grid-2" style="padding: 4px;">
-    <div class="video-wrap"><video preload="none" data-src="media/d4-vinwonders/IMG_3609.mp4" controls muted loop playsinline></video></div>
-    <div class="video-wrap"><video preload="none" data-src="media/d4-vinwonders/IMG_3620.mp4" controls muted loop playsinline></video></div>
+  <div class="video-grid video-grid-2" style="padding:4px">
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d4-vinwonders/IMG_3609.jpg" alt="水上樂園滑道影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d4-vinwonders/IMG_3609.mp4" aria-label="播放：水上樂園滑道影片"><span>▶</span></button></div>
+    <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d4-vinwonders/IMG_3620.jpg" alt="樂園遊樂設施影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d4-vinwonders/IMG_3620.mp4" aria-label="播放：樂園遊樂設施影片"><span>▶</span></button></div>
   </div>
 
-  <div class="split reverse" style="margin-top: 4px;">
+  <div class="split reverse" style="margin-top:4px">
     <div class="split-img">
-      <video preload="none" data-src="media/d4-vinwonders/IMG_3625.mp4" autoplay muted loop playsinline></video>
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d4-vinwonders/IMG_3625.jpg" alt="水上樂園海浪池影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d4-vinwonders/IMG_3625.mp4" aria-label="播放：水上樂園海浪池影片"><span>▶</span></button></div>
       <span class="split-img-label">水上樂園</span>
     </div>
-    <div class="split-content" style="background: var(--warm-white)">
+    <div class="split-content" style="background:var(--warm-white)">
       <span class="section-label">Water Park</span>
       <h3 class="section-title">海浪池裡<br>消磨最後的下午</h3>
       <p class="section-body">海浪池有節奏地推人，戶外大型游泳池沒有邊界感，旁邊有人喝著飲料曬太陽。最後的下午，我們就這樣泡在水裡，假裝沒有明天的班機，假裝還有幾天可以用。</p>
     </div>
   </div>
 
-  <div class="photo-grid photo-grid-2" style="padding: 4px; margin-top: 4px;">
-    <div class="photo-item"><img loading="lazy" src="media/d4-vinwonders/IMG_3612.JPG" alt="樂園景色"></div>
-    <div class="photo-item"><img loading="lazy" src="media/d4-vinwonders/IMG_3623.JPG" alt="最後一抹陽光"></div>
+  <div class="photo-grid photo-grid-2" style="padding:4px;margin-top:4px">
+    <div class="photo-item"><picture><source srcset="media-webp/d4-vinwonders/IMG_3612.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3612.JPG" alt="樂園夕陽景色" width="1600" height="1200"></picture></div>
+    <div class="photo-item"><picture><source srcset="media-webp/d4-vinwonders/IMG_3623.webp" type="image/webp"><img loading="lazy" decoding="async" src="media/d4-vinwonders/IMG_3623.JPG" alt="最後一個下午" width="1600" height="1200"></picture></div>
   </div>
 
-  <div class="full-bleed" style="margin-top: 4px;">
-    <video preload="none" data-src="media/d4-vinwonders/IMG_3627.mp4" controls muted loop playsinline style="width:100%; height: clamp(250px, 40vw, 500px); object-fit: cover; display: block;"></video>
-    <span class="full-bleed-label">VinWonders · 最後一個滑道</span>
+  <div class="vid-bleed" style="margin-top:4px">
+    <div class="vid-wrap">
+      <div class="vid-wrap"><img class="vid-poster" loading="lazy" decoding="async" src="media/posters/d4-vinwonders/IMG_3627.jpg" alt="VinWonders 最後一個滑道影片 封面" width="854" height="480"><button class="vid-play" data-src="media/d4-vinwonders/IMG_3627.mp4" aria-label="播放：VinWonders 最後一個滑道影片"><span>▶</span></button></div>
+    </div>
+    <span class="vid-bleed-label">VinWonders · 最後一個滑道</span>
   </div>
 </div>
 
 
-<!-- ══════════════════════════════════════
-     DAY 5 · 回家
-══════════════════════════════════════ -->
+<!-- ════════════════ DAY 5 ════════════════ -->
 <div id="day5">
   <div class="quote">
     <p class="quote-text">「07:30 退房，08:40 到機場，10:40 起飛。<br>座位上繫好安全帶的那一刻，才終於承認，這次旅行真的結束了。」</p>
     <p class="quote-attr">— JX-334 · PQC → RMQ · 2026.06.13</p>
   </div>
-
-  <div style="padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4rem); background: var(--warm-white); text-align: center;">
-    <span class="section-label" style="display: block; text-align: center; margin-bottom: 1rem;">Day 5 · 回程</span>
-    <h2 class="section-title" style="text-align: center; max-width: 600px; margin: 0 auto 1.5rem;">回台中的飛機上<br>所有人都睡著了</h2>
-    <p class="section-body" style="max-width: 560px; margin: 0 auto; text-align: center; color: var(--brown-mid);">
-      五天四夜。從翡翠灣的游泳池，到日落小鎮的橙色天空，到 Safari 車上的長頸鹿，到 Kiss of the Sea 的煙火，到皇冠假日的無邊際泳池，到 VinWonders 最後那條滑道。<br><br>
-      每一個當下，好像都值得永遠記得。<br><br>
-      感謝富國島——謝謝你那麼藍，那麼熱，那麼好吃。
-    </p>
-    <div style="margin-top: 2.5rem; display: flex; justify-content: center; flex-wrap: wrap; gap: 0.8rem;">
-      <span class="hero-tag" style="background: var(--gold); border-color: var(--gold); color: var(--brown);">5 天</span>
-      <span class="hero-tag" style="background: transparent; border: 1px solid var(--gold); color: var(--brown);">10 個景點</span>
-      <span class="hero-tag" style="background: transparent; border: 1px solid var(--gold); color: var(--brown);">128 張照片</span>
-      <span class="hero-tag" style="background: transparent; border: 1px solid var(--gold); color: var(--brown);">32 段影片</span>
-      <span class="hero-tag" style="background: transparent; border: 1px solid var(--gold); color: var(--brown);">無數防曬</span>
+  <div style="padding:clamp(3rem,6vw,5rem) clamp(1.5rem,5vw,4rem);background:var(--warm-white);text-align:center">
+    <span class="section-label" style="display:block;text-align:center;margin-bottom:1rem">Day 5 · 回程</span>
+    <h2 class="section-title" style="text-align:center;max-width:600px;margin:0 auto 1.5rem">回台中的飛機上<br>所有人都睡著了</h2>
+    <p class="section-body" style="max-width:560px;margin:0 auto;text-align:center;color:var(--brown-mid)">五天四夜。從翡翠灣的游泳池，到日落小鎮的橙色天空，到 Safari 車上的長頸鹿，到 Kiss of the Sea 的煙火，到皇冠假日的無邊際泳池，到 VinWonders 最後那條滑道。<br><br>每一個當下，好像都值得永遠記得。<br><br>感謝富國島——謝謝你那麼藍，那麼熱，那麼好吃。</p>
+    <div style="margin-top:2.5rem;display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem">
+      <span class="hero-tag" style="background:var(--gold);border-color:var(--gold);color:var(--brown)">5 天</span>
+      <span class="hero-tag" style="background:transparent;border:1px solid var(--gold);color:var(--brown)">10 個景點</span>
+      <span class="hero-tag" style="background:transparent;border:1px solid var(--gold);color:var(--brown)">128 張照片</span>
+      <span class="hero-tag" style="background:transparent;border:1px solid var(--gold);color:var(--brown)">32 段影片</span>
+      <span class="hero-tag" style="background:transparent;border:1px solid var(--gold);color:var(--brown)">無數防曬</span>
     </div>
   </div>
 </div>
 
-
-<!-- ══════════════ FOOTER ══════════════ -->
 <footer>
   <h2>富國島五日遊</h2>
-  <p>夫夫員旅 · 2026年6月<br>
-  <span class="footer-gold">Phú Quốc, Vietnam</span><br><br>
-  用 JX 去，帶回來的是一整片翡翠海的顏色。</p>
+  <p>夫夫員旅 · 2026年6月<br><span class="footer-gold">Phú Quốc, Vietnam</span><br><br>用 JX 去，帶回來的是一整片翡翠海的顏色。</p>
 </footer>
 
 <script>
-  // Sticky nav active state
-  const sections = ['day1', 'day2', 'day3', 'day4', 'day5'];
+// ── STICKY NAV ──
+(function(){
   const navLinks = document.querySelectorAll('#main-nav a');
-
-  const navObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinks.forEach(link => link.classList.remove('active'));
-        const active = document.querySelector(`#main-nav a[href="#${entry.target.id}"]`);
-        if (active) active.classList.add('active');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        navLinks.forEach(l => l.classList.remove('active'));
+        const a = document.querySelector('#main-nav a[href="#'+e.target.id+'"]');
+        if(a) a.classList.add('active');
       }
     });
-  }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
-
-  sections.forEach(id => {
+  },{rootMargin:'-30% 0px -60% 0px',threshold:0});
+  ['day1','day2','day3','day4','day5'].forEach(id => {
     const el = document.getElementById(id);
-    if (el) navObserver.observe(el);
+    if(el) obs.observe(el);
+  });
+})();
+
+// ── VIDEO CLICK-TO-LOAD ──
+document.addEventListener('click', function(e){
+  const btn = e.target.closest('.vid-play');
+  if(!btn) return;
+  const wrap = btn.closest('.vid-wrap');
+  if(!wrap) return;
+  const src = btn.dataset.src;
+  if(!src) return;
+  const poster = wrap.querySelector('.vid-poster');
+  if(poster) poster.style.opacity = '0';
+  btn.style.display = 'none';
+  const v = document.createElement('video');
+  v.src = src;
+  v.controls = true;
+  v.autoplay = true;
+  v.muted = true;
+  v.playsInline = true;
+  v.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover';
+  wrap.appendChild(v);
+  setTimeout(() => { if(poster) poster.style.display='none'; }, 300);
+});
+
+// ── LIGHTBOX ──
+(function(){
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lb-img');
+  const lbCounter = document.getElementById('lb-counter');
+  let items = [], idx = 0;
+
+  function openLb(gallery, startIdx){
+    items = Array.from(gallery.querySelectorAll('.gal-item'));
+    idx = startIdx;
+    lb.removeAttribute('hidden');
+    requestAnimationFrame(() => lb.classList.add('open'));
+    document.body.style.overflow = 'hidden';
+    showImg(idx);
+  }
+
+  function closeLb(){
+    lb.classList.remove('open');
+    setTimeout(() => { lb.setAttribute('hidden',''); document.body.style.overflow=''; }, 250);
+  }
+
+  function showImg(i){
+    idx = (i + items.length) % items.length;
+    const item = items[idx];
+    const webp = item.dataset.webp;
+    const jpg = item.dataset.jpg;
+    const alt = item.dataset.alt || '';
+    lbImg.alt = alt;
+    lbImg.src = '';
+    // Try WebP first, fallback to JPG
+    const testImg = new Image();
+    testImg.onload = () => { lbImg.src = webp; };
+    testImg.onerror = () => { lbImg.src = jpg; };
+    testImg.src = webp;
+    lbCounter.textContent = (idx + 1) + ' / ' + items.length;
+  }
+
+  document.addEventListener('click', function(e){
+    const gal = e.target.closest('.gallery');
+    const item = e.target.closest('.gal-item');
+    if(gal && item){
+      const allItems = Array.from(gal.querySelectorAll('.gal-item'));
+      openLb(gal, allItems.indexOf(item));
+      return;
+    }
+    if(e.target.id === 'lb-close' || (e.target === lb && !e.target.closest('.lb-img-wrap'))) closeLb();
+    if(e.target.id === 'lb-prev' || e.target.closest('#lb-prev')) showImg(idx - 1);
+    if(e.target.id === 'lb-next' || e.target.closest('#lb-next')) showImg(idx + 1);
   });
 
-  // Lazy load ALL videos on scroll (data-src → src)
-  const allVideos = document.querySelectorAll('video[data-src]');
-  const videoObserver = new IntersectionObserver((entries, obs) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const v = entry.target;
-        if (v.dataset.src && !v.src) {
-          v.src = v.dataset.src;
-          v.load();
-          // autoplay videos: play when loaded
-          if (v.hasAttribute('autoplay')) {
-            v.addEventListener('canplay', () => v.play().catch(() => {}), { once: true });
-          }
-        }
-        obs.unobserve(v);
-      }
-    });
-  }, { rootMargin: '400px' });
+  document.addEventListener('keydown', e => {
+    if(lb.hasAttribute('hidden')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') showImg(idx - 1);
+    if(e.key === 'ArrowRight') showImg(idx + 1);
+  });
 
-  allVideos.forEach(v => videoObserver.observe(v));
+  // Touch swipe
+  let tx = 0;
+  lb.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - tx;
+    if(Math.abs(dx) > 50) showImg(dx < 0 ? idx + 1 : idx - 1);
+  }, {passive:true});
+})();
 </script>
-
 </body>
 </html>
